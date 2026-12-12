@@ -10,6 +10,7 @@ local Output = "yarm"
 
 local CFiles = {
 	"Source/Main.c",
+	"Source/Formats/elf.c",
 	"Source/Helpers/File.c",
 	"Source/Logging/Logger.c",
 }
